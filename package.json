@@ -1,0 +1,21 @@
+{
+  "name": "trae",
+  "displayName": "trae",
+  "description": "",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": ">=1.0.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "trae-theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/trae-theme.json"
+      }
+    ]
+  }
+}
